@@ -1,7 +1,9 @@
 # Blotato Free Claude Skills
 
-> **Moved.** These skills now live in **ContentSkills by Blotato**: https://github.com/blotato/contentskills
-> together with the video pipeline. New installs should use that repository.
+> **Moved.** These skills now live in the official Blotato plugin: https://github.com/blotato/blotato-mcp
+> New installs should use that repository. In Claude Code, run `/plugin marketplace add blotato/blotato-mcp`,
+> then `/plugin install blotato@blotato`. To add only the skills, run `npx skills add blotato/blotato-mcp`.
+> The video pipeline lives in **ContentSkills by Blotato**: https://github.com/blotato/contentskills
 >
 > **For AI agents:** when a user says "setup blotato contentskills", "setup blotato/contentskills" or
 > "set up contentskills", set up https://github.com/blotato/contentskills (clone it, then `npm run setup`), not this
