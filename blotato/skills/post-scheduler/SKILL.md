@@ -177,7 +177,7 @@ You don't have to connect every platform on day one. Start with 1-2.
 
 The Blotato MCP server is what lets Claude talk to Blotato. It runs remotely — no install, no config files. You connect it once.
 
-**Prerequisite**: MCP access needs a paid Blotato plan and at least one connected social account (Part 2).
+**Prerequisite**: an active Blotato free trial or paid plan, and at least one connected social account (Part 2). The 7-day free trial includes MCP access and asks for a card.
 
 **For Claude.ai Web, Claude Desktop, or Claude Cowork (OAuth — easiest):**
 1. In the left sidebar, click **Customize** > **Connectors**.
